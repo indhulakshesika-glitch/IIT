@@ -1,5 +1,6 @@
+
 import React from 'react';
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import Layout from './components/Layout';
@@ -44,7 +45,7 @@ function AppRoutes() {
 function App() {
   return (
     <AuthProvider>
-      <BrowserRouter>
+      <HashRouter>
         <AppRoutes />
         <Toaster
           position="top-right"
@@ -53,7 +54,7 @@ function App() {
             style: { background: '#1e293b', color: '#f1f5f9', borderRadius: '12px' }
           }}
         />
-      </BrowserRouter>
+      </HashRouter>
     </AuthProvider>
   );
 }
