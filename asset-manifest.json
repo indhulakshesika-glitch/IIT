@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/IIT/static/css/main.e8405d1f.css",
-    "main.js": "/IIT/static/js/main.67ebb89c.js",
+    "main.js": "/IIT/static/js/main.f3b0aa45.js",
     "index.html": "/IIT/index.html",
     "main.e8405d1f.css.map": "/IIT/static/css/main.e8405d1f.css.map",
-    "main.67ebb89c.js.map": "/IIT/static/js/main.67ebb89c.js.map"
+    "main.f3b0aa45.js.map": "/IIT/static/js/main.f3b0aa45.js.map"
   },
   "entrypoints": [
     "static/css/main.e8405d1f.css",
-    "static/js/main.67ebb89c.js"
+    "static/js/main.f3b0aa45.js"
   ]
 }
